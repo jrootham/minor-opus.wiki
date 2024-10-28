@@ -7,7 +7,7 @@ Current practise about types is that they specify representation and ignore sema
 Type categories:
 * Numeric
 * Character
-* String (maybe)
+* String (maybe, language design decision)
 * Reference (pointer)
 * Function (maybe, subset of reference?)
 
