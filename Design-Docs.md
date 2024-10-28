@@ -15,6 +15,7 @@ Syntax is BNF (probably with lists), the others attach definitions to symbols in
 Others
 
 Display/edit specifiers
+* Tree
 * Text
 * Flow diagram
 * Decision tree / Karnaugh map
