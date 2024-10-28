@@ -10,6 +10,8 @@ Foundational
 * Semantics (notably tests and conditionals)
 * Code generation (maybe multiple)
 
+Syntax is BNF (probably with lists), the others attach definitions to symbols in the syntax spec.
+
 Others
 
 Display/edit specifiers
