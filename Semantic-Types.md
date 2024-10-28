@@ -15,7 +15,7 @@ Type categories:
 
 All types have at least a name (id) and a separate representation. Representation conversion is only between types of the same name.
 
-Numeric types also have a unit spec.
+Numeric types also have a unit spec.  Numeric types may have string representations.
 
 Physical unit values should be obvious, including generating different types with arithmetic operations.
 
