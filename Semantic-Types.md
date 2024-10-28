@@ -22,3 +22,7 @@ Physical unit values should be obvious, including generating different types wit
 Index types should have index limits (no out of bounds references).
 
 Money types have currency units.  Conversion rates are application specific, and may require accessing external systems.
+
+There is no required hierarchy of types, a set of types may have a specified hierarchy.
+
+
